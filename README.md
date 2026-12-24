@@ -84,11 +84,11 @@ Empty username shows `Username is required`. Empty password shows `Enter Passwor
 
 ## APK
 
-Upload the APK to `apps/` with this exact name:
+The Sauce Labs My Demo App APK is included in this repository:
 
-```
-apps/mda-2.3.0-27.apk
-```
+`apps/mda-2.3.0-27.apk`
+
+No additional download is required.
 
 That path is `app.path` in `src/test/resources/config/mobile.properties`. `DriverManager` fails fast if the file is missing. If you use a different file name, update `app.path` (or set `APP_PATH`) to match.
 
